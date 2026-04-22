@@ -46,6 +46,10 @@
     display: flex;
     flex-direction: column;
 }
+.buttons {
+    display: flex;
+    flex-direction: row;
+}
 
 .submitbox{
     display: flex;
@@ -53,8 +57,31 @@
     background-color: white;
     flex: 0.5;
     width: 100%;
-    height: 20%
+    padding-bottom: 20px;
+    height: 70%;
 }
+
+.uptext {
+    margin-top: 2px;
+    color: black;
+    font-weight: bold;  
+    margin-left: 40px;  
+}
+
+.field1 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 40px ;
+  }
+
+  .field2 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 40px ;
+  }
+
 .toptext {
     margin-top: auto;
     font-size: 20px;
@@ -72,5 +99,17 @@
     margin-bottom: 10px;
     align-self: center;
     color: white;
-
 }
+
+button {
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 12px 24px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 50px;
+    margin-left: 50px;
+    align-self: flex-start;
+  }
