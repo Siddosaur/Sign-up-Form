@@ -1,0 +1,18 @@
+.page {
+    display: flex;
+    height: 100vh;
+
+  }
+.left {
+    background-color: green;
+    flex: 1;
+    background-image: url('wonder.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.right {
+    background-color: red;
+    flex: 2;
+}
